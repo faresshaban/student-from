@@ -1,0 +1,103 @@
+:root {
+    --mainColor: #ba944d
+}
+
+body {
+    background: #141e30;
+    background: -webkit-linear-gradient(to right,#243b55,#141e30);
+    background: linear-gradient(to right,#243b55,#141e30)
+}
+
+#Registration .box {
+    background: #ada996;
+    background: -webkit-linear-gradient(to right,#eaeaea,#dbdbdb,#f2f2f2,#ada996);
+    background: linear-gradient(to right,#eaeaea,#dbdbdb,#f2f2f2,#ada996);
+    border-radius: 20px;
+    width: 500px;
+    margin: auto;
+    position: relative
+}
+
+#Registration .box i.back {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer
+}
+
+#Registration img {
+    width: 15%
+}
+
+#Registration .box h4 {
+    color: var(--mainColor);
+    font-weight: 500
+}
+
+#Search .input-group {
+    width: 300px;
+    margin: auto
+}
+
+#Data .cover {
+    width: 100%;
+    overflow-x: auto
+}
+
+#Data .cover table {
+    border-radius: 5px;
+    overflow: hidden;
+    min-width: max-content
+}
+
+i {
+    color: var(--mainColor)
+}
+
+@media (max-width: 1300px) {
+    #Registration img {
+        width:30%
+    }
+
+    #Registration .box {
+        width: 280px
+    }
+
+    #Search .input-group {
+        width: 250px
+    }
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    #Registration img {
+        width:25%
+    }
+
+    #Registration .box {
+        width: 350px
+    }
+
+    #Search .input-group {
+        width: 300px
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    #Registration img {
+        width:20%
+    }
+
+    #Registration .box {
+        width: 400px
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    #Registration img {
+        width:15%
+    }
+
+    #Registration .box {
+        width: 500px
+    }
+}
